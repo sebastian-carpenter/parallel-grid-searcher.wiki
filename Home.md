@@ -17,3 +17,14 @@ Roadmap:
 3. Parallelization with Python through the use of ctypes.
 
   I would like to compare the runtimes of the Python parallelized version and my version.
+
+4. Add support for rectangular grids and automatically get the dimensions of a grid.
+
+  This is just quality of life stuff.
+
+  Support for rectangular grids will probably be in a separate file since I would need to pass around more information which would be slower. Of course, 
+  I could do an array of two ints which would probably avoid this problem but it would probably be marginally slower so I will probably segregate the 
+  two.
+
+  And, of course, automatic sizing means it will be easier to call the function and, more practically, it would not be necessary to know the dimensions 
+  of the grid.
