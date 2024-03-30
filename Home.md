@@ -1,6 +1,6 @@
 Roadmap:
 
-1. Planning to improve pthread use in legacy_rev_row.c.
+1. Planning to improve pthread use in parallel_search.c.
 
   Will need to read POSIX documentation before I can do this.
 
