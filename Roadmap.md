@@ -2,6 +2,7 @@
 
   Will need to read POSIX documentation before I can do this.
 
+
 2. Want to create a mk2 which runs with shared memory. [Done, but technically I already did use shared memory]
 
   The shared memory in this case would be the answer and it would theoretically enable faster runtimes.
@@ -12,9 +13,11 @@
 
   Thoughts after implementation: It is faster as desired, but more importantly it is much more stable. I also do use a bit less RAM now.
 
+
 3. Parallelization with Python through the use of ctypes.
 
   I would like to compare the runtimes of the Python parallelized version and my version.
+
 
 4. Add support for rectangular grids and automatically get the dimensions of a grid.
 
